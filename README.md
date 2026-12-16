@@ -411,6 +411,8 @@ SATUSEHAT adalah platform interoperabilitas data kesehatan nasional berbasis **H
 - [Cek Kesiapan SATUSEHAT per RS](https://medminutes.io/integration-hub/cek-kesiapan/) — Rapor kesiapan publik untuk setiap rumah sakit
 - [Playbook SATUSEHAT](https://satusehat.kemkes.go.id/platform/docs/id/playbook/) — Panduan resmi Kemenkes
 - [SATUSEHAT Developer Portal](https://satusehat.kemkes.go.id/platform) — Dokumentasi resmi API
+- [Integrasi SATUSEHAT FHIR untuk SIMRS](https://awsas.my.id/id/blog/integrasi-satusehat-fhir-simrs/) — Panduan praktis onboarding, OAuth2, dan resource FHIR prasyarat sebelum Encounter dikirim dari SIMRS.
+- [Kenapa Integrasi RME ke SATUSEHAT Gagal](https://awsas.my.id/id/blog/kenapa-integrasi-rme-gagal/) — Cara membaca OperationOutcome dan mendiagnosis penyebab kegagalan pengiriman data RME ke SATUSEHAT.
 
 ---
 
